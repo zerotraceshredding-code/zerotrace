@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZeroTrace Shredding — Mobile Hard Drive & Paper Destruction, Pawnee City NE</title>
+<meta name="description" content="Mobile hard drive shredding and secure paper destruction serving Pawnee City, Nebraska. Witnessed on-site destruction with a certificate provided.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0a0a09;
+    --bg-alt: #131311;
+    --bg-card: #17170f;
+    --fg: #f5f3ec;
+    --muted: #9a988e;
+    --muted-dim: #6b695f;
+    --accent: #f2c200;
+    --accent-dim: #a9860a;
+    --line: #2b2a24;
+    --line-soft: #1e1d18;
+    --radius: 2px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:'IBM Plex Sans', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+  }
+
+  ::selection{ background:var(--accent); color:#0a0a09; }
+
+  a{ color:inherit; }
+
+  img, svg{ display:block; max-width:100%; }
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  h1,h2,h3{
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+    margin:0;
+    font-weight:600;
+  }
+
+  .display{
+    font-family:'Anton', sans-serif;
+    text-transform:uppercase;
+    font-weight:400;
+    letter-spacing:0.005em;
+  }
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--accent);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px;
+    background:var(--accent);
+    display:inline-block;
+  }
+
+  p{ color:var(--muted); margin:0; }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:14px 22px;
+    border:1px solid var(--fg);
+    color:var(--fg);
+    background:transparent;
+    transition:background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:hover{ background:var(--fg); color:var(--bg); }
+  .btn.primary{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#141200;
+    font-weight:500;
+  }
+  .btn.primary:hover{
+    background:transparent;
+    color:var(--accent);
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(10,10,9,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 0;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:var(--fg);
+  }
+  .brand svg{ width:34px; height:34px; flex-shrink:0; }
+  .brand .word{ display:flex; flex-direction:column; line-height:1; }
+  .brand .word .zt{
+    font-family:'Anton', sans-serif;
+    font-size:19px;
+    letter-spacing:0.01em;
+  }
+  .brand .word .sh{
+    font-family:'Oswald', sans-serif;
+    font-size:9.5px;
+    letter-spacing:0.32em;
+    color:var(--muted);
+    margin-top:3px;
+  }
+
+  nav.links{
+    display:flex;
+    gap:34px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+  }
+  nav.links a{
+    text-decoration:none;
+    color:var(--muted);
+    transition:color 0.15s ease;
+    position:relative;
+  }
+  nav.links a:hover{ color:var(--fg); }
+
+  .nav-cta{ display:flex; align-items:center; gap:22px; }
+  .nav-cta .btn{ padding:10px 18px; font-size:12px; }
+
+  .menu-toggle{ display:none; background:none; border:1px solid var(--line); color:var(--fg); padding:8px 10px; font-family:'IBM Plex Mono', monospace; }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:104px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{ position:relative; z-index:2; }
+  .hero-eyebrow{ margin-bottom:26px; }
+  .hero h1{
+    font-size:clamp(44px, 7.2vw, 92px);
+    line-height:0.98;
+    max-width:16ch;
+  }
+  .hero h1 .accent-word{ color:var(--accent); }
+  .hero-sub{
+    max-width:520px;
+    margin-top:28px;
+    font-size:17px;
+    color:var(--muted);
+  }
+  .hero-ctas{
+    display:flex;
+    gap:16px;
+    margin-top:40px;
+    flex-wrap:wrap;
+  }
+
+  /* shred divider - signature element */
+  .shred{
+    margin-top:88px;
+    display:flex;
+    flex-direction:column;
+  }
+  .shred-bar{
+    height:8px;
+    background:var(--fg);
+    width:100%;
+  }
+  .shred-strips{
+    display:flex;
+    width:100%;
+    height:64px;
+  }
+  .shred-strips .s{
+    flex:1;
+    background:var(--fg);
+    margin:0 3px;
+    transform-origin:top center;
+  }
+  .shred-strips.torn .s{ background:var(--muted-dim); }
+  .shred-confetti{
+    display:flex;
+    width:100%;
+    height:16px;
+    margin-top:6px;
+  }
+  .shred-confetti .d{
+    width:6px; height:6px;
+    background:var(--muted-dim);
+    transform:rotate(45deg);
+    margin:0 10px;
+  }
+
+  /* generate varied strip heights via nth-child */
+  .shred-strips .s:nth-child(3n){ height:78%; }
+  .shred-strips .s:nth-child(3n+1){ height:100%; }
+  .shred-strips .s:nth-child(3n+2){ height:58%; }
+  .shred-strips .s:nth-child(5n){ height:40%; }
+
+  /* ---------- section shell ---------- */
+  section{ padding:110px 0; border-bottom:1px solid var(--line-soft); }
+  section:last-of-type{ border-bottom:none; }
+  .section-head{ max-width:640px; margin-bottom:56px; }
+  .section-head h2{ font-size:clamp(30px,4vw,46px); margin-top:18px; }
+  .section-head p{ margin-top:16px; font-size:16px; }
+
+  .alt{ background:var(--bg-alt); }
+
+  /* ---------- services ---------- */
+  .service-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .service-card{
+    background:var(--bg);
+    padding:44px;
+    position:relative;
+  }
+  .service-tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--accent-dim);
+    margin-bottom:20px;
+    display:block;
+  }
+  .service-card h3{
+    font-size:26px;
+    margin-bottom:16px;
+  }
+  .service-card p{ font-size:15px; }
+  .service-list{
+    list-style:none;
+    margin:26px 0 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .service-list li{
+    font-size:14px;
+    color:var(--muted);
+    display:flex;
+    gap:10px;
+    align-items:baseline;
+  }
+  .service-list li::before{
+    content:"";
+    width:5px; height:5px;
+    background:var(--accent);
+    flex-shrink:0;
+    transform:translateY(-2px);
+  }
+
+  /* ---------- how it works ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:32px;
+  }
+  .step{ border-top:1px solid var(--line); padding-top:22px; }
+  .step .num{
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--accent);
+    font-size:13px;
+    letter-spacing:0.05em;
+  }
+  .step h3{
+    font-size:17px;
+    margin:14px 0 10px;
+    text-transform:none;
+    font-family:'IBM Plex Sans', sans-serif;
+    font-weight:600;
+  }
+  .step p{ font-size:14px; }
+
+  /* ---------- why it matters ---------- */
+  .why{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:64px;
+    align-items:start;
+  }
+  .why-copy p{ font-size:16px; margin-bottom:18px; }
+  .why-copy p:last-child{ margin-bottom:0; }
+  .why-stat{
+    border-left:2px solid var(--accent);
+    padding-left:22px;
+  }
+  .why-stat .num{
+    font-family:'Anton', sans-serif;
+    font-size:56px;
+    line-height:1;
+    color:var(--fg);
+  }
+  .why-stat .label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-top:10px;
+  }
+
+  /* ---------- location / contact ---------- */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+  }
+  .info-row{
+    display:flex;
+    gap:20px;
+    padding:22px 0;
+    border-top:1px solid var(--line);
+  }
+  .info-row:last-child{ border-bottom:1px solid var(--line); }
+  .info-row .icon{
+    width:20px; flex-shrink:0; margin-top:3px; color:var(--accent);
+  }
+  .info-row .label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--muted-dim);
+    margin-bottom:6px;
+  }
+  .info-row .value{ font-size:16px; color:var(--fg); }
+  .info-row a.value{ text-decoration:none; border-bottom:1px solid var(--line); }
+  .info-row a.value:hover{ border-color:var(--accent); color:var(--accent); }
+
+  .map-block{
+    border:1px solid var(--line);
+    background:var(--bg-card);
+    padding:36px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    min-height:320px;
+  }
+  .map-pin{
+    width:46px; height:46px; color:var(--accent);
+  }
+  .map-block .addr{
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    font-size:22px;
+    margin-top:24px;
+    letter-spacing:0.02em;
+  }
+  .map-block .city{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--muted);
+    margin-top:8px;
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    padding:56px 0 40px;
+    background:var(--bg-alt);
+  }
+  .foot-grid{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:32px;
+  }
+  .foot-brand{ display:flex; align-items:center; gap:12px; }
+  .foot-brand svg{ width:26px; height:26px; }
+  .foot-brand span{
+    font-family:'Anton', sans-serif;
+    font-size:15px;
+    text-transform:uppercase;
+  }
+  .foot-meta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--muted-dim);
+    text-align:right;
+  }
+  .foot-meta div{ margin-bottom:4px; }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 880px){
+    nav.links, .nav-cta .btn.ghost{ display:none; }
+    .menu-toggle{ display:block; }
+    .service-grid{ grid-template-columns:1fr; }
+    .steps{ grid-template-columns:1fr 1fr; }
+    .why{ grid-template-columns:1fr; }
+    .contact-grid{ grid-template-columns:1fr; }
+    section{ padding:76px 0; }
+    .hero{ padding-top:88px; }
+  }
+  @media (max-width: 520px){
+    .wrap{ padding:0 20px; }
+    .steps{ grid-template-columns:1fr; }
+    .hero-ctas .btn{ width:100%; justify-content:center; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="ZeroTrace Shredding home">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="6" width="20" height="22" rx="1.5" stroke="currentColor" stroke-width="2.4"/>
+        <circle cx="16" cy="15.5" r="7" stroke="currentColor" stroke-width="2.4"/>
+        <circle cx="16" cy="15.5" r="1.8" fill="currentColor"/>
+        <rect x="24" y="16" width="15" height="18" rx="1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M31 16v-4l4 4" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <line x1="4" y1="36" x2="42" y2="36" stroke="currentColor" stroke-width="2.4"/>
+      </svg>
+      <span class="word">
+        <span class="zt">ZeroTrace</span>
+        <span class="sh">Shredding</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#why">Why it matters</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn ghost">Get a quote</a>
+      <a href="mailto:zerotraceshredding@gmail.com" class="btn primary">Email us</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">MENU</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="border-bottom:none; padding-bottom:0;">
+    <div class="wrap">
+      <div class="hero-eyebrow eyebrow">PAWNEE CITY, NEBRASKA · MOBILE &amp; DROP&#8209;OFF DESTRUCTION</div>
+      <h1 class="display">Your data.<br>Destroyed —<br><span class="accent-word">not deleted.</span></h1>
+      <p class="hero-sub">We shred hard drives on-site while you watch, and take paper drop-offs at our office on G Street. When we leave, there's nothing left to recover.</p>
+      <div class="hero-ctas">
+        <a href="mailto:zerotraceshredding@gmail.com?subject=Schedule%20mobile%20hard%20drive%20shredding" class="btn primary">Schedule mobile shredding</a>
+        <a href="#contact" class="btn">Drop off paper</a>
+      </div>
+    </div>
+
+    <div class="shred wrap" aria-hidden="true">
+      <div class="shred-bar"></div>
+      <div class="shred-strips">
+        <div class="s"></div><div class="s"></div><div class="s"></div><div class="s"></div>
+        <div class="s"></div><div class="s"></div><div class="s"></div><div class="s"></div>
+        <div class="s"></div><div class="s"></div><div class="s"></div><div class="s"></div>
+        <div class="s"></div><div class="s"></div><div class="s"></div><div class="s"></div>
+        <div class="s"></div><div class="s"></div><div class="s"></div><div class="s"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What we destroy</div>
+        <h2>Two ways in. One result.</h2>
+        <p>Whatever the format, it leaves in pieces — and it doesn't leave until you've seen it happen.</p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <span class="service-tag">On-site · by appointment</span>
+          <h3>Mobile hard drive shredding</h3>
+          <p>Our shredder comes to you — office, warehouse, or home. Drives, tapes, and mobile devices go in whole and come out as scrap metal, right in your parking lot.</p>
+          <ul class="service-list">
+            <li>Witnessed destruction, start to finish</li>
+            <li>Handles hard drives, SSDs, tapes, and phones</li>
+            <li>Certificate of destruction provided</li>
+            <li>Serving Pawnee City and the surrounding area</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <span class="service-tag">Drop-off · 615 G Street</span>
+          <h3>Walk-in paper shredding</h3>
+          <p>Bring boxes, folders, or bags of documents to our office. We keep it secure from the moment it's in our hands to the moment it's confetti.</p>
+          <ul class="service-list">
+            <li>No appointment needed for small loads</li>
+            <li>Confidential handling with a clear chain of custody</li>
+            <li>Certificate of destruction available on request</li>
+            <li>Ask about standing pickup for businesses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How it works</div>
+        <h2>From inquiry to gone.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>Reach out</h3>
+          <p>Email us what needs destroying — hard drives, paper, or both — and roughly how much.</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>We schedule it</h3>
+          <p>Mobile jobs get a set appointment. Paper drop-off is flexible — just bring it by the office.</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>You watch it happen</h3>
+          <p>Every hard drive is shredded on-site, in full view, before we ever pull out of the lot.</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>Get your certificate</h3>
+          <p>A certificate of destruction confirms the job is done, for your own records.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IT MATTERS -->
+  <section id="why">
+    <div class="wrap why">
+      <div class="why-copy">
+        <div class="eyebrow" style="margin-bottom:18px;">Why it matters</div>
+        <h2 style="font-size:clamp(28px,3.6vw,38px); margin-bottom:24px;">Deleted isn't destroyed.</h2>
+        <p>Formatting a drive or emptying the recycle bin doesn't remove your data — it just hides the shortcut to it. Anyone with basic recovery software can pull files off a drive that looks empty.</p>
+        <p>Old bank records, client files, tax documents, medical paperwork — the same is true on paper. Once it's in a dumpster, it isn't yours to control anymore.</p>
+        <p>Physical destruction, done in front of you, is the only way to know for certain that a file, a drive, or a document is actually gone.</p>
+      </div>
+      <div class="why-stat">
+        <div class="num">0</div>
+        <div class="label">Recoverable files from a shredded drive</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / LOCATION -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Bring it by, or have us come to you.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="info-row">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z" stroke="currentColor" stroke-width="1.8"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div>
+              <div class="label">Email</div>
+              <a class="value" href="mailto:zerotraceshredding@gmail.com">zerotraceshredding@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div>
+              <div class="label">Office &amp; paper drop-off</div>
+              <div class="value">615 G Street, Pawnee City, NE 68420</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 12l2-7h14l2 7" stroke="currentColor" stroke-width="1.8"/><path d="M5 12h14v6H5z" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="18" r="1.4" fill="currentColor"/><circle cx="16" cy="18" r="1.4" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <div class="label">Mobile shredding</div>
+              <div class="value">We travel to you for on-site hard drive destruction. Email ahead to confirm your area and set a time.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-block">
+          <div>
+            <svg class="map-pin" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.8 7-12.6A7 7 0 105 9.4C5 15.2 12 22 12 22z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.4" r="2.6" fill="currentColor"/></svg>
+            <div class="addr">615 G Street</div>
+            <div class="city">Pawnee City, NE 68420</div>
+          </div>
+          <a href="mailto:zerotraceshredding@gmail.com?subject=Paper%20drop-off" class="btn" style="margin-top:28px; align-self:flex-start;">Email before you drop off</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="6" width="20" height="22" rx="1.5" stroke="currentColor" stroke-width="2.4"/>
+        <circle cx="16" cy="15.5" r="7" stroke="currentColor" stroke-width="2.4"/>
+        <circle cx="16" cy="15.5" r="1.8" fill="currentColor"/>
+        <rect x="24" y="16" width="15" height="18" rx="1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M31 16v-4l4 4" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <line x1="4" y1="36" x2="42" y2="36" stroke="currentColor" stroke-width="2.4"/>
+      </svg>
+      <span>ZeroTrace Shredding</span>
+    </div>
+    <div class="foot-meta">
+      <div>615 G Street, Pawnee City, NE 68420</div>
+      <div>zerotraceshredding@gmail.com</div>
+      <div>&copy; 2026 ZeroTrace Shredding. Certificates of destruction provided on request.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
